@@ -8,8 +8,8 @@ print("Loading models (this may take 10-15 seconds)...")
 # Load LLM (4GB model)
 llm = Llama(
     model_path="mistral-7b-instruct-v0.2.Q4_K_M.gguf",
-    n_ctx=2048,          # Context window
-    n_gpu_layers=0,      # CPU only (set to 35+ for GPU)
+    n_ctx=5000,          # Context window
+    n_gpu_layers=35,      # CPU only (set to 35+ for GPU)
     verbose=False        # Suppress llama.cpp logs
 )
 
